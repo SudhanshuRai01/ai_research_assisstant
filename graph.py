@@ -9,7 +9,7 @@ load_dotenv()
 llm = HuggingFaceEndpoint(
     repo_id="google/gemma-3n-E4B-it",
     temperature=0.7,
-    max_new_tokens=512
+    max_new_tokens=1500
 )
 
 model = ChatHuggingFace(llm=llm)
